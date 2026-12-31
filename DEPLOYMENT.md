@@ -61,18 +61,7 @@ This repository includes `netlify.toml`, so Netlify will use the correct build c
 
 This repository includes `vercel.json`, so Vercel will use `npm run build` and serve `dist` with SPA routing.
 
-### Option 3: GitHub Pages
-
-1. Push the repository to GitHub.
-2. Open **Settings > Pages**.
-3. Set **Build and deployment > Source** to **GitHub Actions**.
-4. Push to the `main` branch.
-
-The included `.github/workflows/deploy-github-pages.yml` workflow builds and deploys the project automatically. It also sets the repository-name base path for Vite.
-
-**Note**: GitHub Pages uses HTTPS by default.
-
-### Option 4: Local Server (Development/Testing)
+### Option 3: Local Server (Development/Testing)
 
 For local network access with HTTPS:
 
@@ -106,7 +95,7 @@ For local network access with HTTPS:
 - Production must use HTTPS
 
 ### Solutions:
-1. Use platforms with built-in HTTPS (Netlify, Vercel, GitHub Pages)
+1. Use platforms with built-in HTTPS (Netlify or Vercel)
 2. Configure HTTPS on your server
 3. Use reverse proxy (nginx, Apache) with SSL certificate
 
@@ -339,11 +328,6 @@ npm run build && netlify deploy --prod
 ### Vercel:
 ```bash
 npm run build && vercel --prod
-```
-
-### GitHub Pages:
-```bash
-npm run deploy
 ```
 
 ---

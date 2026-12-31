@@ -1,0 +1,5 @@
+{
+  "name": "Copy of TLC Digital Twin",
+  "description": "A real-time 3D digital twin of a Torpedo Ladle Car (TLC) visualizing tilt angles and molten metal pouring simulation.",
+  "requestFramePermissions": []
+}
